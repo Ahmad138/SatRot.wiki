@@ -1,1 +1,1 @@
-SatRot or Satellite rotator it's a system that designed to track the location of the satellites that desired to follow where can be used fro different purposes. one of the main objective is to make it portable therefore it could be taken to what ever the environment that the user wanted  
+SatRot or Satellite rotator it's a system that designed to track the location of the satellites that desired to follow where can be used for different purposes. one of the main objectives is to make it portable therefore it could be taken to the environment that the user wanted.
