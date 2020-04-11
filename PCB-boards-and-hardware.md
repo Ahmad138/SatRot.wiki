@@ -1,3 +1,8 @@
+# Objective 
+The objective of this page is to outline the components used in the project. The initial idea was to obtain data using IMU and two motors to move the antenna
+
+# Board
+
 The following boards were soldered and used in the project
 
 ![Motor Driver chip]
@@ -12,4 +17,5 @@ GUI:
 
 A 12v battery was supplied to generate enough power for the motors.
 
+# Components 
 Here is the main component has been used in the project:
