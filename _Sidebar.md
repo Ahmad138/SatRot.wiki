@@ -11,7 +11,7 @@
     * [Assembly](https://github.com/Ahmad138/SatRot/wiki/Assembly)
   * [Electronics](https://github.com/Ahmad138/SatRot/wiki/Electronics)
     * [Requirements](https://github.com/Ahmad138/SatRot/wiki/Electronics-Requirements)
-    * [Schematics](https://github.com/Ahmad138/SatRot/wiki/Sechmatics)
+    * [Schematics](https://github.com/Ahmad138/SatRot/wiki/Schematics)
     * [PCB Designs](https://github.com/Ahmad138/SatRot/wiki/PCB-Designs)
     * [Components](https://github.com/Ahmad138/SatRot/wiki/Electronics-Components)
     * [Complete Setup](https://github.com/Ahmad138/SatRot/wiki/Electronics-Complete-Setup)
