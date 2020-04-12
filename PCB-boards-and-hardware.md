@@ -19,3 +19,7 @@ A 12v battery was supplied to generate enough power for the motors.
 
 # Components 
 Here is the main component has been used in the project:
+
+Raspberry pi:
+Driver motors
+
