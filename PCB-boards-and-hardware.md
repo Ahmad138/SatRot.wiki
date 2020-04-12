@@ -25,3 +25,6 @@ Here is the main component has been used in the project:
 Raspberry pi:
 Driver motors
 
+```bash
+sudo apt-get install qt5-default
+```
