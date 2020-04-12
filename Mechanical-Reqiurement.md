@@ -1,0 +1,1 @@
+https://github.com/Ahmad138/SatRot/wiki/Mechanical-Reqiurement
