@@ -10,6 +10,8 @@ The following boards were soldered and used in the project
 
 ![IMU Chip]
 (https://drive.google.com/open?id=1t4S-PDrSutYedeMK9Wa7P-vEu0wAXAAC)
+[](code/branch/mohamedSalih/Images/IMG_5494.JPEG)
+
 
 Power Circuit:
 
