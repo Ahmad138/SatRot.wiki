@@ -4,7 +4,7 @@
   * [Project Evolution](https://github.com/Ahmad138/SatRot/wiki/Project-Evolution)
 * [Development](https://github.com/Ahmad138/SatRot/wiki/Development)
   * [Mechanical](https://github.com/Ahmad138/SatRot/wiki/Mechanical)
-    * [Requirements](https://github.com/Ahmad138/SatRot/wiki/Mechanical-Requirement)
+    * [Requirements](https://github.com/Ahmad138/SatRot/wiki/Mechanical-Reqiurement)
     * [Concept](https://github.com/Ahmad138/SatRot/wiki/Concepts)
     * [CAD Designs](https://github.com/Ahmad138/SatRot/wiki/CAD-Designs)
     * [3D Printing](https://github.com/Ahmad138/SatRot/wiki/3D-Printing)
