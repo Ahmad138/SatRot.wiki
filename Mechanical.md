@@ -1,1 +1,1 @@
-Mechanical
+The mechanical part required using two motors one for azimuth movement and the other for elevation movement, where those two will be responsible for the movement of the antenna to be facing the satellite orbit
