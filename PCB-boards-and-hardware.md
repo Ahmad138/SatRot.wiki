@@ -5,6 +5,8 @@ The objective of this page is to outline the components used in the project. The
 
 The following boards were soldered and used in the project
 
+<img src="https://github.com/Ahmad138/SatRot/blob/mohamedSalih/Images/IMG_5489.JPEG?raw=true" width="30%" height="30%" alt="SatRot Logo">
+
 ![Motor Driver chip]
 (https://drive.google.com/open?id=1HvUYLp_TJOif0-NQIVqgYjfQGpzywrcl)
 
