@@ -6,9 +6,15 @@ The objective of this page is to outline the components used in the project. The
 The following boards were soldered and used in the project
 
 Motor Driver board:
+
+
+
 <img src="https://github.com/Ahmad138/SatRot/blob/master/Images/IMG_5491.JPEG?raw=true" width="30%" height="30%" alt="Driver board">
 
 IMU board:
+
+
+
 <img src="https://github.com/Ahmad138/SatRot/blob/master/Images/IMG_5494.JPEG?raw=true" width="30%" height="30%" alt="IMU board">
 
 
