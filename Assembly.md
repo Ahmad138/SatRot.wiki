@@ -1,1 +1,2 @@
-Assembly
+# The idea
+The plan was to insert the motors into the 3D design one in the bottom and the other in the top where the antenna will be attached through a shaft which will be rotating to track the satellite 
