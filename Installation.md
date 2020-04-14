@@ -42,4 +42,11 @@ Then run the installation command with -y flag for quick installation for the pa
     sudo apt-get install -y qt5-qmake
 
 
+### Installing QtWebEngine
+
+To install QtWebEngine could follow the instructions on those sites it depends on ubuntu version
+
+ 1. [QtWebEngine](https://wiki.qt.io/QtWebEngine/How_to_Try)
+ 2. [QtWebEngine-2](https://ubuntu.pkgs.org/18.04/ubuntu-universe-amd64/qtwebengine5-dev_5.9.5+dfsg-0ubuntu2_amd64.deb.html)
+
 
