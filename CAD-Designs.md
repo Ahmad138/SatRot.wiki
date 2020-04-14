@@ -4,21 +4,13 @@
 
 
 
-
-<img src="https://github.com/Ahmad138/SatRot/blob/Images/Media/3D-Design%231.png
-?raw=true" width="30%" height="30%" alt="3D-Design#1">
+![3D-Design#1](https://github.com/Ahmad138/SatRot/blob/Images/Media/3D-Design%231.png)
 
 
+![3D-Design#2](https://github.com/Ahmad138/SatRot/blob/Images/Media/3D-Design%232.png)
 
 
-<img src="https://github.com/Ahmad138/SatRot/blob/Images/Media/3D-Design%232.png
-?raw=true" width="30%" height="30%" alt="3D-Design#2">
-
-
-
-
-<img src="https://github.com/Ahmad138/SatRot/blob/Images/Media/3D-Design%233.png
-?raw=true" width="30%" height="30%" alt="3D-Design#3">
+![3D-Design#3](https://github.com/Ahmad138/SatRot/blob/Images/Media/3D-Design%233.png)
 
 
 
