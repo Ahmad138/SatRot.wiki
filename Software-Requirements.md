@@ -4,3 +4,5 @@
  - Cmake
  - Qwebengine
  - Qt-5
+ - QTimer
+
