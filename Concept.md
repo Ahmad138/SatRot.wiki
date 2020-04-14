@@ -2,3 +2,4 @@
 
 
 The weight of the antenna was calculated to match the motors torque, therefore the motors can handle the weight and provide easy movement for the antenna
+
