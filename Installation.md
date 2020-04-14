@@ -1,1 +1,29 @@
-Installation
+# Installation
+The following steps show how to install all the software and the packages required.
+## Installing Qt
+Download the source from [Qt Downloading](https://www.qt.io/download-open-source#section-2) for the offline source to which its better because it downloads all the packages with it, not like the online version
+
+### Install
+Then install the program and running it from the downloaded folder using the following command for the permission
+
+    chmod +x qt-opensource-linux-x64-5.7.0.run
+    ./qt-opensource-linux-x64-5.7.0.run
+
+### Install g++
+Now install g++
+
+    sudo apt-get install build-essential
+
+### Install configuration library 
+
+    sudo apt-get install libfontconfig1
+
+### Install the OpenGl libraries
+
+    sudo apt-get install mesa-common-dev
+
+The above command doesn't work with the recent Ubuntu versions. therefore an additional package needs to be installed using the following command:
+
+    sudo apt-get install libglu1-mesa-dev -y
+    
+P.s. This step is not necessary if the ubuntu version is not recent.
