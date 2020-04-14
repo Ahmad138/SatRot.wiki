@@ -27,3 +27,19 @@ The above command doesn't work with the recent Ubuntu versions. therefore an add
     sudo apt-get install libglu1-mesa-dev -y
     
 P.s. This step is not necessary if the ubuntu version is not recent.
+
+
+## Installing qt5-qmake 
+
+Qt 5 qmake Makefiles generation tool and this is how to install it:
+
+First by run update command to update the package repositories
+
+    `sudo apt-get update -y`
+
+Then run the installation command with -y flag for quick installation for the packages
+
+    sudo apt-get install -y qt5-qmake
+
+
+
