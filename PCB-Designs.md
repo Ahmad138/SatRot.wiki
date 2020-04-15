@@ -27,13 +27,12 @@ GUI:
 ![GUI](https://github.com/Ahmad138/SatRot/blob/master/Images/IMG_5608.JPEG)
 
 
-A 12v battery was supplied to generate enough power for the motors.
 
 ## Components 
 
 ### Main componanet
 
-SatRot was built to be modular, portable and completely standalone. This required some components that need to provide adequate power and control. Below are some of the main requirements.
+SatRot was built to be modular, portable and completely standalone. This required some components that need to provide adequate power and control. Below are some of the main requirements. A 12v battery required to supply enough power for the motors.
 
  -  A4988 stepper driver chips
 -   MPU-9250
