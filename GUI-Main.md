@@ -5,4 +5,3 @@ The satellite simulator was developed using QT, an integrated development enviro
 
 ![GUI screenshot](https://github.com/Ahmad138/SatRot/blob/Images/Media/GUI%20screenshot.png)
 
-![GUI screenshoot](https://drive.google.com/open?id=1QFnPbIOqFNv-tiatqhNtLnm444QZEB0j)
