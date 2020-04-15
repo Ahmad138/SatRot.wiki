@@ -3,7 +3,7 @@ The objective of this page is to outline the components used in the project. The
 
 # Board
 
-The following boards were soldered and used in the project
+The following boards that printed and needed in the project
 
 Motor Driver board:
 
@@ -20,12 +20,24 @@ IMU board:
 
 Power Circuit:
 
+![Power Circuit](https://github.com/Ahmad138/SatRot/blob/master/Images/IMG_5609.JPEG)
+
 GUI:
+
+![GUI](https://github.com/Ahmad138/SatRot/blob/master/Images/IMG_5608.JPEG)
+
 
 A 12v battery was supplied to generate enough power for the motors.
 
-# Components 
-Here is the main component has been used in the project:
+## Components 
 
-Raspberry pi:
-Driver motors
+### Main componanet
+
+SatRot was built to be modular, portable and completely standalone. This required some components that need to provide adequate power and control. Below are some of the main requirements.
+
+ -  A4988 stepper driver chips
+-   MPU-9250
+-   Nema17 2A stepper motors
+-   12V batteries
+
+
