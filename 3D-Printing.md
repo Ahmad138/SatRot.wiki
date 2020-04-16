@@ -1,2 +1,2 @@
 **Unfortunately** :cry:   
-:disappointed_relieved: due to COVID-19 the printing of the design was put in hold until further notification 
+:disappointed_relieved: due to COVID-19 the printing of the design was put on hold until further notification. We will continue as soon as we have access to the workshops again when this pandemic is over. 
