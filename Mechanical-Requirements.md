@@ -4,7 +4,7 @@ The mechanical requirements are not much. Most of the parts will be printed usin
 
 
  - M2.5 bolts and nuts
- - Brass or plastic spaces
+ - Brass or nylon spaces
  - Tripod stand
  - 2 Nema17 Stepper motors
  - 3D Design 
@@ -12,4 +12,4 @@ The mechanical requirements are not much. Most of the parts will be printed usin
 
 The 3D casing and the antenna will be mounted on the Tripod stand so that it could be portable and easy to carry   :sunglasses: . The Nema17 motors come with their own 90° brackets for mounting and nuts. There was no need for any complex manufacturing.
 
-
+![nema17 bracket](https://github.com/Ahmad138/SatRot/blob/master/Mechanical/Images/stepper-motor-mounting-bracket-nema-23.jpg)
