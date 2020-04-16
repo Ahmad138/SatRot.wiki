@@ -3,13 +3,13 @@ The mechanical requirements are not much. Most of the parts will be printed usin
 , we cannot access the workshops to complete the mechanical parts :pensive:). Below are the few items required at the moment: 
 
 
- - M2.3 bolts and nuts
+ - M2.5 bolts and nuts
  - Brass or plastic spaces
  - Tripod stand
- - 2 Stepper motor
+ - 2 Nema17 Stepper motors
  - 3D Design 
 
 
-The Brass is for creating the antenna which is lighter, The 3D model and the antenna will be standing on the Tripod stand so that it could be portable and easy to carry   :sunglasses:  :sunglasses:
+The 3D casing and the antenna will be mounted on the Tripod stand so that it could be portable and easy to carry   :sunglasses: . The Nema17 motors come with their own 90° brackets for mounting and nuts. There was no need for any complex manufacturing.
 
 
