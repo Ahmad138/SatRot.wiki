@@ -25,7 +25,7 @@
   * [Software Structure](https://github.com/Ahmad138/SatRot/wiki/Software-Structure)
   * [User Stories](https://github.com/Ahmad138/SatRot/wiki/User-Stories)
   * [UML Diagrams](https://github.com/Ahmad138/SatRot/wiki/UML-Diagrams)
-  * [Documentation](https://github.com/Ahmad138/SatRot/wiki/Documentation)
+  * [Documentation](https://ahmad138.github.io/)
 * [Telecommunication](https://github.com/Ahmad138/SatRot/wiki/Telecommunication)
   * [Requirements](https://github.com/Ahmad138/SatRot/wiki/Telecommunication-Requirements)
   * [Antenna Design](https://github.com/Ahmad138/SatRot/wiki/Antenna-Design)
