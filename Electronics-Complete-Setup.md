@@ -1,6 +1,6 @@
 ## Final scene :metal:
 
-This is the final design after assembling all the boards together and connected to the raspberry pi while they connected to the 12v battery
+This is the final design after assembling all the boards together and connected to the raspberry pi powered using the rechargeable 12v battery.
 
 ![final setup](https://github.com/Ahmad138/SatRot/blob/Images/Media/IMG_5615.JPEG)
 
