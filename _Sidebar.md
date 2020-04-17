@@ -37,7 +37,7 @@
 * [Project Management](https://github.com/Ahmad138/SatRot/wiki/Project-Management)
 * [Future Works](https://github.com/Ahmad138/SatRot/wiki/Future-Works)
 * [Contributing](https://github.com/Ahmad138/SatRot/wiki/Contributing)
-* [Code of Conduct](https://github.com/Ahmad138/SatRot/wiki/Code-of-Conduct)
+* [Code of Conduct](https://github.com/Ahmad138/SatRot/blob/master/CODE_OF_CONDUCT.md)
 * [Promotions](https://github.com/Ahmad138/SatRot/wiki/Promotions)
 * [FAQ](https://github.com/Ahmad138/SatRot/wiki/FAQ)
 * [Team](https://github.com/Ahmad138/SatRot/wiki/Team)
