@@ -1,11 +1,9 @@
-## Requirement  
 
 
-SatRot was built to be modular, portable and completely standalone. This required some components that need to provide adequate power and control. Below are some of the main requirements. A 12v battery required to supply enough power for the motors.
+Some of the components in this circuit board come in a very very small package. This means that a very good soldering skill is required so as not destroy the chip. These are the few other skills required to design and print the boards:
 
- -  A4988 stepper driver chips
--   MPU-9250
--   Nema17 2A stepper motors
--   12V batteries
-
-The rest of the list could be found here --> 
+ - Soledering skill
+ - Circuit design software (we used Orcad Allegro, but you can use any software you are comfortable with)
+ - PCB design (again, use whatever software you are comfortable with)
+ - Test and measurement kits like multimeter, oscilloscope etc
+ - Lots and lots of patience  :weary:
