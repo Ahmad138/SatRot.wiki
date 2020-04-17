@@ -1,4 +1,4 @@
-## Final scene :sunglasses: :metal:
+## Final scene :metal:
 
 This is the final design after assembling all the boards together and connected to the raspberry pi while they connected to the 12v battery
 
