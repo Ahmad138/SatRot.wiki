@@ -1,34 +1,9 @@
-# Build and install
+It is very easy to run a test in this application. Enter the directory of the module you want to test, compile it, and run the test.
 
-> These are the steps that need to do in order to run the project in any device that running under Linux 
+>For exmple, to run the apiTest, cd into apiTest directory, build it and run ```make check```:
 
-git clone https://github.com/Ahmad138/SatRot.git
-
-## To install main-GUI on ubuntu
-
-    cd satrot/Software/SatRot-GUI
-    mkdir build && cd build
-    qmake ..
-    make .
-    sudo make install
-    cd GUI-Main
-    ./GUI-Main
-
-## To install RotorDriver-GUI on raspberry pi 3
-
-    cd satrot/Software/RotorDriver-GUI
-    mkdir build && cd build
-    qmake ..
-    make .
-    sudo make install
-    cd RotorDriver
-    ./RotorDriver
-
-## To run tests, cd into each module test you want to perform and run it. for example:
-
+```bash
     cd build/apiTest
-
-
-# Video
-
-This video demonstrated how the program works and interfere with manual setup, to view it go to :point_right: [GUI Test](https://youtu.be/J3mfMoxapPA) 
+    make check
+```
+<!-- image/video link-->
