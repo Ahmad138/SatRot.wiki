@@ -1,6 +1,5 @@
-# Installation
 The following steps show how to install all the software and the packages required.
-## Installing Qt
+### Installing Qt
 Download the source from [Qt Downloading](https://www.qt.io/download-open-source#section-2) for the offline source to which its better because it downloads all the packages with it, not like the online version
 
 ### Install
