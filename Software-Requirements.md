@@ -3,26 +3,28 @@ The software development requires C++ on Linux environment (we used ubuntu 19.10
 NB: Instructions will be based on Qt5.14.1
 
 **Warning** : Be sure to have some knowledge of:
-
+```
  -  C++ before starting!
  - Bash terminal
  - Make (very basic)
  - qmake (basic)
  - qtest
-
+```
 ### Requirements
 **OS** 
+```
  - Ubuntu 19.10 (to be used to develop Main-GUI)
  - Raspbian on Raspberry Pi3 (to develop the rotator-GUI)
+```
 
 ### Applications
-
+```
  - Qt5
  - GNURadio for the RTL-SDR Digital Signal Processing
-
+```
 ### Dependencies
 **Qt**
-
+```
  - Using C++14
  - g++
  - zlib1g-dev 
@@ -31,7 +33,7 @@ NB: Instructions will be based on Qt5.14.1
  - graphviz 
  - libboost-all-dev 
  - libssl-dev
-
+```
 > **Installing the dependencies**
 ```bash
 # C++14
@@ -47,12 +49,12 @@ sudo apt-get install wiringpi
 ```
 
 **GNURadio**
-
+```
  - rtl-sdr
  - gr-osmosdr
  - libusb
  - libboost-dev
-
+```
 > **Installing the dependencies**
 ```bash
 sudo apt-get update
