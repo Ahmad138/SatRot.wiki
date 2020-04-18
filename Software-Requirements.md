@@ -4,7 +4,7 @@ NB: Instructions will be based on Qt5.14.1
 
 **Warning** : Be sure to have some knowledge of:
 ```
- -  C++ before starting!
+ - C++ before starting!
  - Bash terminal
  - Make (very basic)
  - qmake (basic)
