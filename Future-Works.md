@@ -1,6 +1,8 @@
-So far the project is designed to track on satellite each time which uses only one controller. 
-  * The future plane is to share the rotation between multiple controllers with queuing. 
-  * IMU accuracy will be improved in position.
-  * Extracting data automatically and downloading all the information required automatically.
-  * The future plane is connect to the multiple rotators at the same time.  
-  * The future plane is to track several satellite automatically.Alongside the tracking.
+So far, the project is designed to track only one satellite automatically at a time. We plan on expanding its capabilities further. The following are the future plans of the project development:
+ 
+  * Sharing the rotator between multiple controllers with queuing capabilities. 
+  * IMU implementation to increase positioning accuracy (though, stepper motors are sufficient in doing that).
+  * Downloading data automatically and saving all of it locally for later use from satellites.
+  * Connecting to multiple rotators at the same time to control them simultaneously. 
+
+Feel free to suggest and contribute to its development.
