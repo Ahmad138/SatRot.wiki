@@ -1,6 +1,7 @@
 The software development requires C++ on Linux environment (we used ubuntu 19.10 and raspberry pi 3 raspbian os) along with Qt5 which is where most of the work will be on. The following packages are needed to make sure that Qt performs perfectly.
 
 NB: Instructions will be based on Qt5.14.1
+
 **Warning** : Be sure to have some knowledge of:
 
  -  C++ before starting!
@@ -17,7 +18,7 @@ NB: Instructions will be based on Qt5.14.1
 ### Applications
 
  - Qt5
- - GNURadio for the RTL-SDR DSP
+ - GNURadio for the RTL-SDR Digital Signal Processing
 
 ### Dependencies
 **Qt**
