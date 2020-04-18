@@ -4,5 +4,6 @@ So far, the project is designed to track only one satellite automatically at a t
   * IMU implementation to increase positioning accuracy (though, stepper motors are sufficient in doing that).
   * Downloading data automatically and saving all of it locally for later use from satellites.
   * Connecting to multiple rotators at the same time to control them simultaneously. 
+  * Increasing the pool of instructions between the rotator and main-GUI
 
 Feel free to suggest and contribute to its development.
