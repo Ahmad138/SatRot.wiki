@@ -1,51 +1,108 @@
-The following steps show how to install all the software and the packages required.
+The following steps show how to install all the required software and the packages including the satrot applications.
 ### Installing Qt
-Download the source from [Qt Downloading](https://www.qt.io/download-open-source#section-2) for the offline source to which its better because it downloads all the packages with it, not like the online version
+Download the source from [Qt Downloading]([https://www.qt.io/offline-installers](https://www.qt.io/offline-installers)) for the offline source which is better because it downloads everything including examples to help you start with it. You could also use the online version or the ```apt``` package manager.
 
-### Install
-Then install the program and running it from the downloaded folder using the following command for the permission
+NB: Make sure you install all the dependencies from [here](https://github.com/Ahmad138/SatRot/wiki/Software-Requirements)
 
-    chmod +x qt-opensource-linux-x64-5.7.0.run
-    ./qt-opensource-linux-x64-5.7.0.run
+> Install the program by running it from the downloaded folder using the following commands.
+```bash
+    chmod +x qt-opensource-linux-x64-5.14.1.run
+    ./qt-opensource-linux-x64-5.14.1.run
+ ```
 
-### Install g++
-Now install g++
+> Install Qt on raspberry pi 3 after installing all the dependencies and also wiringpi for the drivers
 
-    sudo apt-get install build-essential
-
-### Install configuration library 
-
-    sudo apt-get install libfontconfig1
-
-### Install the OpenGl libraries
-
-    sudo apt-get install mesa-common-dev
-
-The above command doesn't work with the recent Ubuntu versions. therefore an additional package needs to be installed using the following command:
-
-    sudo apt-get install libglu1-mesa-dev -y
-    
-P.s. This step is not necessary if the ubuntu version is not recent.
+```bash
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get qt5-default qtcreator wiringpi
+```
 
 
-## Installing qt5-qmake 
+### Installing GNURadio on Raspberrypi 3
 
-Qt 5 qmake Makefiles generation tool and this is how to install it:
+After installing all the dependencies from [here](https://github.com/Ahmad138/SatRot/wiki/Software-Requirements), you can go ahead and install gnuradio
 
-First by run update command to update the package repositories
+```bash
+sudo apt-get install gnuradio gnuradio-dev
+```
 
-    `sudo apt-get update -y`
+after it has installed, we have a couple of other steps to do to ensure or RTL-SDR is recognised and works well.
 
-Then run the installation command with -y flag for quick installation for the packages
+**Set access to USB devices**
+Plug in the RTL-SDR device and check it's ID with ```lsusb ``` command. You will see something like:
+```
+Bus 001 Device 004: ID **0bda:2838** Realtek Semiconductor Corp. RTL2838U DVB-T
+Bus 001 Device 003: ID 0424:ec00 Standard Microsystems Corp. SMSC9512/9514 Fast Ethernet Adapter
+Bus 001 Device 002: ID 0424:9514 Standard Microsystems Corp.
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+```
 
-    sudo apt-get install -y qt5-qmake
+look for the ID of the RTL.SDR device like ```0bda:2838```.  Next, open and edit the rules file:
 
+```bash
+sudo nano /etc/udev/rules.d/20.rtlsdr.rules
+```
+...and add this line to it:
+```
+SUBSYSTEM=="usb", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="2838", GROUP="adm", MODE="0666", SYMLINK+="rtl_sdr"
+```
+>NB: If you are using several RTL-SDR devices, you can add several lines to this file.
 
-### Installing QtWebEngine
+**Increasing swap space**
+This step is not compulsory, but extra memory is always good for compiling and running realtime devices. You can "expand" new memory by just increasing the swap space if you have extra space on your memory card. Open the configuration file:
 
-To install QtWebEngine could follow the instructions on those sites it depends on ubuntu version
+```bash
+sudo nano /etc/dphys-swapfile
+```
+>look for default value in Raspbian, which is: CONF_SWAPSIZE=100
 
- 1. [QtWebEngine](https://wiki.qt.io/QtWebEngine/How_to_Try)
- 2. [QtWebEngine-2](https://ubuntu.pkgs.org/18.04/ubuntu-universe-amd64/qtwebengine5-dev_5.9.5+dfsg-0ubuntu2_amd64.deb.html)
+Change it to: ```CONF_SWAPSIZE=1024``` and restart the service that manages the swapfile on Rasbian:
 
+```bash
+sudo /etc/init.d/dphys-swapfile stop
+sudo /etc/init.d/dphys-swapfile start
+```
 
+Verify by using the following command: ```free -m```
+
+### Installing SatRot Main-GUI
+To install the SatRot Main-GUI program on Ubuntu, issue the following commands:
+
+```bash
+git clone https://github.com/Ahmad138/SatRot.git
+
+# To install main-GUI on ubuntu
+cd satrot/Software/SatRot-GUI
+mkdir build && cd build
+qmake ..
+make
+
+# To run the program 
+cd GUI-Main
+./GUI-Main
+
+```
+>NB: If you are facing issues building using 'make', look at this [issue](https://github.com/Ahmad138/SatRot/issues/61) and see if it applies to you. if not, open a new issue and ask for help.
+
+### Installing Satrot RotorDriver-GUI
+To install the satrot RotorDriver-GUI program on Raspberry pi 3, issue the following commands:
+
+```bash
+git clone https://github.com/Ahmad138/SatRot.git
+
+# To install RotorDriver-GUI on raspberrypi 3
+cd satrot/Software/RotorDriver-GUI
+mkdir build && cd build
+qmake ..
+make
+
+sudo make install
+cd RotorDriver
+./RotorDriver
+
+# To run tests, cd into each module test you want to perform and run it after build. for example:
+cd build/apiTest
+make check
+
+```
