@@ -2,7 +2,8 @@
 
 Nowadays, since social media is the source for promotion of every product of a piece of work, therefore, we choose twitter, Facebook, and youtube to promote our project and besides that, we created a website also using SITTE123 for more professional sites 
 
-Twitter :point_down:
+  
+:point_right: [Twitter](https://twitter.com/sat_rot)  :point_left:
  
 
 ![twitter 1 screenshot](https://github.com/Ahmad138/SatRot/blob/mo-salah-images/Documents/Images/Promotion/twitter%20screenshot.png)
@@ -12,18 +13,18 @@ Twitter :point_down:
 ![twitter 2 screenshot](https://github.com/Ahmad138/SatRot/blob/mo-salah-images/Documents/Images/Promotion/Twitter-screenshot-2.png)
 
 
-Facebook page :point_down: 
+:point_right: [Facebook](https://www.facebook.com/SatRot-109843980689069/?modal=admin_todo_tour):point_left: 
 
 
 ![Facebook screenshot](https://github.com/Ahmad138/SatRot/blob/mo-salah-images/Documents/Images/Promotion/Facebook%20screenshot.png)
 
 
-Youtube page :point_down: 
+:point_right: [YouTube](https://www.youtube.com/channel/UCDHKf9GR-runCQVeQGb74Bw?view_as=subscriber):point_left:
 
 ![YouTube page](https://github.com/Ahmad138/SatRot/blob/mo-salah-images/Documents/Images/Promotion/youtube%20screenshot.png)
 
 
-SITE123 page :point_down: 
+:point_right: [SatRot](https://5e8b5de29b512.site123.me/) :point_left: 
 
 
 ![Site 123 screenshot](https://github.com/Ahmad138/SatRot/blob/mo-salah-images/Documents/Images/Promotion/sitte123-screenshot.png)
