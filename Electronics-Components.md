@@ -1,6 +1,6 @@
 # Components
 
-This is the full list of the components that were used and need in the project :point_down:
+This is the full list of the components that were used and need in the project :point_down:, bear with us because it's a bit long :pray:
 
 
 | s/n | Component | Quantity | Footprint | Unit Price | Total | Link |
