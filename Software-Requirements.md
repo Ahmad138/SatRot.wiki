@@ -1,10 +1,61 @@
-The software development requires C++ on Linux environment (we used ubuntu 19.10 and raspberry pi 3 rasbian os) along with Qt5 which is where most of the work will be on. The following packages are needed to make sure that Qt performs perfectly.
+The software development requires C++ on Linux environment (we used ubuntu 19.10 and raspberry pi 3 raspbian os) along with Qt5 which is where most of the work will be on. The following packages are needed to make sure that Qt performs perfectly.
 
 NB: Instructions will be based on Qt5.14.1
+**Warning** : Be sure to have some knowledge of:
 
- - Qmake
- - Cmake
- - Qwebengine
- - Qt-5
- - QTimer
+ -  C++ before starting!
+ - Bash terminal
+ - Make (very basic)
+ - qmake (basic)
+ - qtest
 
+### Requirements
+**OS** 
+ - Ubuntu 19.10 (to be used to develop Main-GUI)
+ - Raspbian on Raspberry Pi3 (to develop the rotator-GUI)
+
+### Applications
+
+ - Qt5
+ - GNURadio for the RTL-SDR DSP
+
+### Dependencies
+**Qt**
+
+ - Using C++14
+ - g++
+ - zlib1g-dev 
+ - make 
+ - doxygen 
+ - graphviz 
+ - libboost-all-dev 
+ - libssl-dev
+
+> **Installing the dependencies**
+```bash
+# C++14
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install -qq g++-6
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-6 90
+sudo apt-get --yes install qt5-default qt514-meta-full qt514tools qt514webengine qt514base qt514imageformats qt514svg libqt5webkit5-dev qt514charts-no-lgpl qt514xmlpatterns
+sudo apt-get install zlib1g-dev g++ cmake doxygen graphviz libboost-all-dev libssl-dev
+
+# only on the raspberry pi
+sudo apt-get install wiringpi
+```
+
+**GNURadio**
+
+ - rtl-sdr
+ - gr-osmosdr
+ - libusb
+ - libboost-dev
+
+> **Installing the dependencies**
+```bash
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install rtl-sdr gr-osmosdr libusb-1.0.0 libusb-dev libboost-dev libboost-all-dev
+```
+Head over to the [Installation guide](https://github.com/Ahmad138/SatRot/wiki/Installation) to install the programs.
