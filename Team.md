@@ -19,3 +19,5 @@ The team has divided the tasks in order to meet the deadline. According to every
   - Circuit design  
   - connection between the PCB and the software.
   - Promotion
+
+> NB: It is worth noting that most of the time, tasks were shared, interchanged and worked on collaboratively with disregard to assigned tasks especially when a team member is struggling with the given task.
