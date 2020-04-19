@@ -9,14 +9,14 @@ The team has divided the tasks in order to meet the deadline. According to every
   - Promotion
   - Doxygen documentation
 
-**Mohamed Salah (2425778s)**: focused most of the development on the Mechanical section.  
+**Mohamed Salah (2425778S)**: focused most of the development on the Mechanical section.  
   - controlling two stepper motors (One for azimuth movement and the other for elevation movement designing).
   - He has considered all the environment factor associate the movement of the motors.
   - 3D printed plastic parts (Due to Covid-19 not finished).#
   - Promotion
   - Website development
 
-**Mohamed Abdalla (2302420a)**: has worked on the Orcad and designing the circuit.
+**Mohamed Abdalla (2302420A)**: has worked on the Orcad and designing the circuit.
   - PCB design. 
   - Circuit design  
   - connection between the PCB and the software.
