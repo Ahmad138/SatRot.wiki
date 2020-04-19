@@ -17,8 +17,10 @@
 > It found it approximately 1kHz
 
 5. **Buffering of data: how many samples?** 
+> We didn't need to do any buffer for the data since that they called from the API
 
 6. **How does the buffering impact on the realtime performance and how much latency is introduced?** 
+> Since there was no buffering used, therefore, the latency was hardly recognizable 
 
 7. **Postprocessing of data and how that introduces latencies/processor load?** 
 
