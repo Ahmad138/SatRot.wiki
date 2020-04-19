@@ -7,5 +7,6 @@ So far, the project is designed to track only one satellite automatically at a t
   * Increasing the pool of instructions between the rotator and main-GUI
   * Ability to transmit information not just receive to satellites and have a duplex connection.
   * Add compatibilty with other satellite tracking software like GPredict, Orbitron etc.
+  * Convert the rotator to IoT devices that can communicate with each other seamlessly.
 
 Feel free to suggest and contribute to its development.
