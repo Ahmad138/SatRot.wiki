@@ -69,5 +69,5 @@ This is the full list of the components that were used and need in the project :
 | 53 | * Battery | 1 | 12V | £36 | £36 | [Link](https://uk.rs-online.com/web/p/rechargeable-battery-packs/7770400/) |
 |  |  |  |  |  |  |  |
 
-**P.s** the symbol (*) that used here to tell that these components were able to get them either from university or borrowed from a friend, therefore there was no need to order them
+> **P.s** the symbol (*) that used here to tell that these components were able to get them either from university or borrowed from a friend, therefore there was no need to order them
 
