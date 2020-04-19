@@ -43,7 +43,7 @@
   * Ahmad Mohammed: was the manager and working on some of the code
   * Mohamed Salih: was responsible for the hardware and some of the code
   * Mohamed Abdallah: was responsible for the electric section
-> More can be found [Here](https://github.com/Ahmad138/SatRot/wiki/Team)
+> More can be found [Team](https://github.com/Ahmad138/SatRot/wiki/Team)
 
 16. **How much time is allocated to hard, software and debugging and how is this interleaved?** 
 > For the hardware we spend 2 weeks on finish it and resolving every problem with, therefore every time a stage finished it checked if there are any issues and fixed immediately to reduce wasted time, for the software maximum of 2 days were given to solve the bug.
