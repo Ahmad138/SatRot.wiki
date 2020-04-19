@@ -43,15 +43,19 @@
   * Ahmad Mohammed: was the manager and working on some of the code
   * Mohamed Salih: was responsible for the hardware and some of the code
   * Mohamed Abdallah: was responsible for the electric section
-> More can be found 
+> More can be found [Here](https://github.com/Ahmad138/SatRot/wiki/Team)
 
 16. **How much time is allocated to hard, software and debugging and how is this interleaved?** 
+> For the hardware we spend 2 weeks on finish it and resolving every problem with, therefore every time a stage finished it checked if there are any issues and fixed immediately to reduce wasted time, for the software maximum of 2 days were given to solve the bug.
 
 17. **Which version control software is used? How are releases/milestones done and numbered?** 
+> Qt 14.5 was used along Qt5, the releases and milestones can be found :point_right: 
 
 18. **What is the release strategy/publication/publicity? How is that measured and deemed to be successful?** 
+> The release strategy was forcing on Twitter and Facebook at the beginning and the plan was to make 2 posts per/day to drag audience attention every day and that will make them have more interest on the project
 
 19. **Would users of social media or general users would like it and share it?** 
+> yes, because its the human nature to like and share an interesting idea and everything that has a relation to space
 
 20. **Measurement of success of the application in the context of the problem given and evaluation of it.** 
 
