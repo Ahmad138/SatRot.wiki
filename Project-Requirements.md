@@ -1,4 +1,3 @@
-## The Requirements for the Project:
 The level of this project is medium to advanced. As such, some basic skills are required to successfully replicate this project. We will break down each requirement according to the different sections.
 
 ### General Requirements
@@ -6,7 +5,7 @@ For general requirements, you need to know the following:
 
  - Knowing how to use Raspberry Pi 3 - learn [here](https://www.imore.com/how-get-started-using-raspberry-pi)
  - Basic Linux usage - Learn [here](https://www.youtube.com/watch?v=V1y-mbWM3B8)
- - Git - [here](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
+ - Git - Learn [here](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
 
 
 ### Mechanical
