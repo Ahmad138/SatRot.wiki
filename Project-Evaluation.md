@@ -4,7 +4,7 @@
 > The response of the application was extremely smooth, but it depended on the device that worked on it 
 
 2. **Overall latency permitted between physical event and output (control output or display of data).** 
-> The latency was almost unrecognizable is it was approximately 0.0001ms 
+> The latency was almost unrecognizable is it was approximately 10-25ms during the servo motor testing
 
 3. **What deadlines need to be met?** 
 > we put 4 deadlines:
