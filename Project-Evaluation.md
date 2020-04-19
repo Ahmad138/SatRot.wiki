@@ -49,7 +49,7 @@
 > For the hardware we spend 2 weeks on finish it and resolving every problem with, therefore every time a stage finished it checked if there are any issues and fixed immediately to reduce wasted time, for the software maximum of 2 days were given to solve the bug.
 
 17. **Which version control software is used? How are releases/milestones done and numbered?** 
-> Qt 14.5 was used along Qt5, the releases and milestones can be found :point_right: 
+> Qt 14.5 was used along Qt5, the releases and milestones can be found :point_right: [Project management ](https://github.com/Ahmad138/SatRot/wiki/Project-Management)
 
 18. **What is the release strategy/publication/publicity? How is that measured and deemed to be successful?** 
 > The release strategy was forcing on Twitter and Facebook at the beginning and the plan was to make 2 posts per/day to drag audience attention every day and that will make them have more interest on the project
