@@ -36,12 +36,19 @@ NB: Instructions will be based on Qt5.14.1
 ```
 > **Installing the dependencies**
 ```bash
-# C++14
+# Using C++14
+
+#Add the repo for latest qt
+sudo add-apt-repository ppa:beineri/opt-qt-5.14.0-bionic
 sudo apt-get update
 sudo apt-get upgrade
+
+#Install the packages
 sudo apt-get install -qq g++-6
 sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-6 90
-sudo apt-get --yes install qt5-default qt514-meta-full qt514tools qt514webengine qt514base qt514imageformats qt514svg libqt5webkit5-dev qt514charts-no-lgpl qt514xmlpatterns
+sudo apt-get --yes install qt5-default qt514-meta-full qt514tools \
+qt514webengine qt514base qt514imageformats qt514svg libqt5webkit5-dev \
+qt514charts-no-lgpl qt514xmlpatterns qtwebengine5-dev
 sudo apt-get install zlib1g-dev g++ cmake doxygen graphviz libboost-all-dev libssl-dev
 
 # only on the raspberry pi
