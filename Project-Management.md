@@ -1,4 +1,3 @@
-# Project Management
 
 > This chapter was constructed to talk about how the project was managed to communicate between the group members 
 
