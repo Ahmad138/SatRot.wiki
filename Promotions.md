@@ -31,6 +31,10 @@ Nowadays, since social media is a major tool for promotion of alomst every produ
 
 :point_right: [Hackaday](https://hackaday.io/project/171052-satrot-taking-everyone-to-space) :point_left: 
 
+![Hackaday-1](https://github.com/Ahmad138/SatRot/blob/mo-salah-images/Documents/Images/Promotion/Hackaday-1.png)
+
+![Hackaday-2](https://github.com/Ahmad138/SatRot/blob/mo-salah-images/Documents/Images/Promotion/Hackaday-2.png)
+
 
 ## Future Work
 - Instructables page coming soon
