@@ -40,5 +40,5 @@
 * [Code of Conduct](https://github.com/Ahmad138/SatRot/blob/master/CODE_OF_CONDUCT.md)
 * [Promotions](https://github.com/Ahmad138/SatRot/wiki/Promotions)
 * [FAQ](https://github.com/Ahmad138/SatRot/wiki/FAQ)
-* [Team](https://github.com/Ahmad138/SatRot/wiki/Team)
+* [Team & Contributions](https://github.com/Ahmad138/SatRot/wiki/Team)
 * [Acknowledgement](https://github.com/Ahmad138/SatRot/wiki/Acknowledgement)
