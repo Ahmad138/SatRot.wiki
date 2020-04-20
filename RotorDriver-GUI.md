@@ -13,3 +13,8 @@ It has five main sections.
 
 Down below shows how to use the RotatorDriver-GUI.
 <!-- images/gif/videos -->
+
+
+![](https://github.com/Ahmad138/SatRot/blob/master/Software/Images/Screenshot%20from%202020-04-20%2006-30-291.png)
+
+![](https://github.com/Ahmad138/SatRot/blob/master/Software/Images/Screenshot%20from%202020-04-20%2006-43-20.png)
