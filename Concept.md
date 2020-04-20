@@ -4,3 +4,4 @@ The weight of the antenna was calculated to match the motors' torque, noting tha
 
 <!-- get concept images -->
 
+![](https://github.com/Ahmad138/SatRot/blob/master/Mechanical/Images/WhatsApp%20Image%202020-04-17%20at%2012.01.15.jpeg)
