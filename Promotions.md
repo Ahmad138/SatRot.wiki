@@ -1,6 +1,6 @@
 # Promotions
 
-Nowadays, since social media is the source for promotion of every product of a piece of work, therefore, we choose twitter, Facebook, and youtube to promote our project and besides that, we created a website also using SITTE123 for more professional display of our product. 
+Nowadays, since social media is a major tool for promotion of alomst every product out there, therefore, we chose twitter, Facebook, instagram, hackaday and youtube to promote our project and besides that, we created a website also using at [SatRot](https://5e8b5de29b512.site123.me/) for more professional display of our product. 
 
   
 :point_right: [Twitter](https://twitter.com/sat_rot)  :point_left:
@@ -28,6 +28,8 @@ Nowadays, since social media is the source for promotion of every product of a p
 
 
 ![Site 123 screenshot](https://github.com/Ahmad138/SatRot/blob/mo-salah-images/Documents/Images/Promotion/sitte123-screenshot.png)
+
+:point_right: [Hackaday](https://hackaday.io/project/171052-satrot-taking-everyone-to-space) :point_left: 
 
 
 ## Future Work
