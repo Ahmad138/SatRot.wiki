@@ -28,4 +28,4 @@ The time and the milestones of the project was monitored using a Gantt chart tim
 |[4.0](https://github.com/Ahmad138/SatRot/milestone/5)  | get user long and lat location automatically and manually | completed|
 |[5.0](https://github.com/Ahmad138/SatRot/milestone/6)  | get sat data | completed|
 
-see other [milestones ]([https://github.com/Ahmad138/SatRot/milestones](https://github.com/Ahmad138/SatRot/milestones)) on the milestones tab
+see other [milestones](https://github.com/Ahmad138/SatRot/milestones) on the milestones tab
