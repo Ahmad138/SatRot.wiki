@@ -1,4 +1,4 @@
-The components used for the telecome system are few. The following table shows the components required and where to get them.
+The components used for the telecom system are few. The following table shows the components required and where to get them.
 
 |s/n|  Component| Quantity|Price per unit (£)| Total (£)|Link
 |--|--|--|--|--|--|
