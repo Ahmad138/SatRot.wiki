@@ -9,3 +9,5 @@ There are many types of SDR in the market with wide range of prices. Different t
 To boost the signal received, the usage of a low noise amplifier was required. We used a really cheap high frequency, low noise transistor for the amplification. It has a nominal amplification of 20 decibels.
 
 <!-- lna --> 
+
+![](https://github.com/Ahmad138/SatRot/blob/master/Telecom/Images/617xMImo5gL._SY355_.jpg)
