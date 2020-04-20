@@ -1,6 +1,6 @@
 The following steps show how to install all the required software and the packages including the satrot applications.
 ### Installing Qt
-Download the source from [Qt Downloading]([https://www.qt.io/offline-installers](https://www.qt.io/offline-installers)) for the offline source which is better because it downloads everything including examples to help you start with it. You could also use the online version or the ```apt``` package manager.
+Download the source from [Qt website](https://www.qt.io/offline-installers) for the offline source which is better because it downloads everything including examples to help you start with it. You could also use the online version from the ```apt``` package manager.
 
 NB: Make sure you install all the dependencies from [here](https://github.com/Ahmad138/SatRot/wiki/Software-Requirements)
 
@@ -29,8 +29,8 @@ sudo apt-get install gnuradio gnuradio-dev
 
 after it has installed, we have a couple of other steps to do to ensure or RTL-SDR is recognised and works well.
 
-**Set access to USB devices**
-Plug in the RTL-SDR device and check it's ID with ```lsusb ``` command. You will see something like:
+**Set access to USB devices**:
+Plug in the RTL-SDR device and check its ID with ```lsusb ``` command. You will see something like:
 ```
 Bus 001 Device 004: ID **0bda:2838** Realtek Semiconductor Corp. RTL2838U DVB-T
 Bus 001 Device 003: ID 0424:ec00 Standard Microsystems Corp. SMSC9512/9514 Fast Ethernet Adapter
@@ -49,7 +49,7 @@ SUBSYSTEM=="usb", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="2838", GROUP="adm"
 ```
 >NB: If you are using several RTL-SDR devices, you can add several lines to this file.
 
-**Increasing swap space**
+**Increasing swap space**:
 This step is not compulsory, but extra memory is always good for compiling and running realtime devices. You can "expand" new memory by just increasing the swap space if you have extra space on your memory card. Open the configuration file:
 
 ```bash
