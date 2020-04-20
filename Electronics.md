@@ -11,7 +11,7 @@ Let us look at the electronics system in the following sub chapters:
 * [Complete setup](https://github.com/Ahmad138/SatRot/wiki/Electronics-Complete-Setup)
 
 
-                        Pins
+**Drivers Pin Connections**
 |  | Wiring Pi | Driver Az | Wiring Pi | Driver EL |
 |--|--|--|--|--|
 | enable | 0 | 11 | 1 | 12 |
@@ -23,7 +23,7 @@ Let us look at the electronics system in the following sub chapters:
 
 
 
-              IMU
+**IMU Pins connections**
 | IMU | Wiring | Raspberry Pi |
 |--|--|--|
 | SDA | 8 | 3 |
