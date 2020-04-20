@@ -18,3 +18,14 @@ The time and the milestones of the project was monitored using a Gantt chart tim
 ![Gantt chart](https://github.com/Ahmad138/SatRot/blob/mo-salah-images/Documents/Images/Block%20Diagrams/SatRot%20Project(1).png) 
 
 ## Road Map
+
+|Milestone| Feature | Status|
+|--|--|--|
+|[0.0](https://github.com/Ahmad138/SatRot/milestone/1)  | planning & systems setup | completed|
+|[1.0](https://github.com/Ahmad138/SatRot/milestone/2)  | api implementation | completed|
+|[2.0](https://github.com/Ahmad138/SatRot/milestone/3)  | webview for Map |completed |
+|[3.0](https://github.com/Ahmad138/SatRot/milestone/4)  | http file download from api |completed |
+|[4.0](https://github.com/Ahmad138/SatRot/milestone/5)  | get user long and lat location automatically and manually | completed|
+|[5.0](https://github.com/Ahmad138/SatRot/milestone/6)  | get sat data | completed|
+
+see other [milestones ]([https://github.com/Ahmad138/SatRot/milestones](https://github.com/Ahmad138/SatRot/milestones)) on the milestones tab
