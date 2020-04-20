@@ -25,3 +25,7 @@ The second section is the controls panel. This section is sub-divied into 5 diff
 Below is a full demonstration of Main-GUI usage.
 
 <!-- add images/videos-->
+
+![](https://github.com/Ahmad138/SatRot/blob/master/Software/Images/Screenshot%20from%202020-04-18%2020-23-42.png)
+
+![](https://github.com/Ahmad138/SatRot/blob/master/Software/Images/Screenshot%20from%202020-04-18%2020-24-21.png)
