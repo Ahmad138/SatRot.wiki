@@ -1,6 +1,6 @@
 
 
-The design for the 3D printing was done using Tinkercad browser. The design itself was design considering the resistance to the windy weather of Glasgow and the rain :smile: . The images below show the casing of the rotator itself and the demo antenna mounted on it.
+The design for the 3D printing was done using Tinkercad browser. The design itself was done considering the resistance to the windy weather of Glasgow and the rain :smile: . The images below show the casing of the rotator itself and the demo antenna mounted on it.
 
 
 ![3D-Design#1](https://github.com/Ahmad138/SatRot/blob/Images/Media/3D-Design%231.png)
