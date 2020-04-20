@@ -1,7 +1,7 @@
 
 This chapter talks about how the project was managed to communicate between the group members 
 
-## Kanban
+## Kanban Agile Methodology Managment
 
 The project was supervised using kanban GitHub project management, kanban is a project management method that is  used to manage any size of a workgroup and presenting the roles and tasks that needed to be done during the work period. The **[Project](https://github.com/Ahmad138/SatRot/projects)** page on Github was used to manage each aspect of the project as follows: 
 
@@ -16,3 +16,5 @@ Also the **[ISSUES](https://github.com/Ahmad138/SatRot/issues)** page is used to
 The time and the milestones of the project was monitored using a Gantt chart timeline as shown below 
 
 ![Gantt chart](https://github.com/Ahmad138/SatRot/blob/mo-salah-images/Documents/Images/Block%20Diagrams/SatRot%20Project(1).png) 
+
+## Road Map
