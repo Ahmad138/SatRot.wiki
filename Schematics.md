@@ -6,7 +6,7 @@ This board has the 2 * A4988 stepper drivers for the motors. It has the current 
 ![Driver board schematic](https://github.com/Ahmad138/SatRot/blob/master/Electronics%20and%20Electrical/Images/Screenshot%20from%202020-04-17%2011-39-43.png?raw=true)
 
 ### IMU Board
-The IMU board is a fairly simple board. It has just the MPU-9250 chip and a couple of resistors and capacitors. It has a power input of 3V3 and has I^2^C connection to the raspberry pi. Other output pins were also provided if required such as interrupt pin. The pins require pull up resistors and some, pull down resistors. More on the full components list [here](https://github.com/Ahmad138/SatRot/wiki/Electronics-Components)
+The IMU board is a fairly simple board. It has just the MPU-9250 chip and a couple of resistors and capacitors. It has a power input of 3V3 and has I2C connection to the raspberry pi. Other output pins were also provided if required such as interrupt pin. The pins require pull up resistors and some, pull down resistors. More on the full components list [here](https://github.com/Ahmad138/SatRot/wiki/Electronics-Components)
 
 <!-- Add schematic image of IMU board-->
 ![IMU schematic](https://github.com/Ahmad138/SatRot/blob/master/Electronics%20and%20Electrical/Images/Screenshot%20from%202020-04-17%2011-38-52.png?raw=true)
